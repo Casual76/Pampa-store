@@ -8,13 +8,6 @@
       "ref": "main"
     },
     {
-      "id": "codex",
-      "repoOwner": "Casual76",
-      "repoName": "Codex",
-      "manifestPath": "manifest.json",
-      "ref": "main"
-    },
-    {
       "id": "fluid-glass",
       "repoOwner": "Casual76",
       "repoName": "fluid-engine",
@@ -43,32 +36,11 @@
       "ref": "main"
     },
     {
-      "id": "galleria",
-      "repoOwner": "Casual76",
-      "repoName": "GallerIA",
-      "manifestPath": "manifest.json",
-      "ref": ""
-    },
-    {
-      "id": "keyvoice",
-      "repoOwner": "Casual76",
-      "repoName": "KeyVoice",
-      "manifestPath": "manifest.json",
-      "ref": "main"
-    },
-    {
       "id": "mycloud-gallery",
       "repoOwner": "Casual76",
       "repoName": "MyCloud-Gallery",
       "manifestPath": "manifest.json",
       "ref": "main"
-    },
-    {
-      "id": "pampa-invaders",
-      "repoOwner": "Casual76",
-      "repoName": "Pampa-invaders",
-      "manifestPath": "manifest.json",
-      "ref": ""
     },
     {
       "id": "pampa-notes",
@@ -78,13 +50,6 @@
       "ref": "main"
     },
     {
-      "id": "pampa-skylines",
-      "repoOwner": "Casual76",
-      "repoName": "Pampa-s-skylines",
-      "manifestPath": "manifest.json",
-      "ref": ""
-    },
-    {
       "id": "pampa-sounds",
       "repoOwner": "Casual76",
       "repoName": "Pampa-sounds",
@@ -92,30 +57,9 @@
       "ref": "main"
     },
     {
-      "id": "pampa-star-shooter",
-      "repoOwner": "Casual76",
-      "repoName": "Pampa-star-shooter",
-      "manifestPath": "manifest.json",
-      "ref": ""
-    },
-    {
-      "id": "pampa-widgets",
-      "repoOwner": "Casual76",
-      "repoName": "Pampa-widgets",
-      "manifestPath": "manifest.json",
-      "ref": "main"
-    },
-    {
       "id": "pampai",
       "repoOwner": "Casual76",
       "repoName": "PampAI",
-      "manifestPath": "manifest.json",
-      "ref": "main"
-    },
-    {
-      "id": "universal-converter",
-      "repoOwner": "Casual76",
-      "repoName": "universal_converter",
       "manifestPath": "manifest.json",
       "ref": "main"
     }
