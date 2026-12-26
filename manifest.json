@@ -66,22 +66,24 @@
   ],
   "storeReleases": {
     "stable": {
-      "version": "2.0.0",
-      "releaseDate": "2026-12-25",
-      "changelog": "Lo Store ha una grafica nuova, anche per i tablet. I download si mettono in pausa e riprendono, e ogni app viene controllata prima di installarla. Puoi aggiornare tutto insieme o scegliere che cosa.\n\nAndroid può chiederti una conferma per ogni app: resta nello Store fino alla fine.",
-      "releaseTag": "stable-pampa-store-v2.0.0",
-      "apkAsset": "pampa-store-2.0.0.apk",
-      "sizeBytes": 9508968,
-      "sha256": "df5686b3bd758187a6448f906274b1b1293e1d8b7698b1c3bff6ad4cad70448a"
+      "version": "2.0.1",
+      "versionCode": 37,
+      "releaseDate": "2026-12-26",
+      "changelog": "Lo Store ora aspetta a scaricare quando sei in roaming o col risparmio dati, e ti dice perché. Se non vuoi aspettare, tocca «Scarica comunque». Sui dati mobili vedi prima quanti MB sono.\nDalla cronologia puoi reinstallare la versione che hai senza perdere i dati. Tornare a una versione più vecchia cancella i dati dell'app: ora lo Store te lo dice e ti spiega come farlo a mano.\nQuando manca la rete te lo dice a parole. Nel catalogo le icone sono più grandi.",
+      "releaseTag": "stable-pampa-store-v2.0.1",
+      "apkAsset": "pampa-store-2.0.1.apk",
+      "sizeBytes": 9529888,
+      "sha256": "cc1c2a7b4ce9aee6c0352a33efae34a09a987a59940940745d059383e0a31bbf"
     },
     "beta": {
-      "version": "2.0.0",
-      "releaseDate": "2026-12-25",
-      "changelog": "Lo Store ha una grafica nuova, anche per i tablet. I download si mettono in pausa e riprendono, e ogni app viene controllata prima di installarla. Puoi aggiornare tutto insieme o scegliere che cosa.\n\nAndroid può chiederti una conferma per ogni app: resta nello Store fino alla fine.",
-      "releaseTag": "stable-pampa-store-v2.0.0",
-      "apkAsset": "pampa-store-2.0.0.apk",
-      "sizeBytes": 9508968,
-      "sha256": "df5686b3bd758187a6448f906274b1b1293e1d8b7698b1c3bff6ad4cad70448a"
+      "version": "2.0.1",
+      "versionCode": 37,
+      "releaseDate": "2026-12-26",
+      "changelog": "Lo Store ora aspetta a scaricare quando sei in roaming o col risparmio dati, e ti dice perché. Se non vuoi aspettare, tocca «Scarica comunque». Sui dati mobili vedi prima quanti MB sono.\nDalla cronologia puoi reinstallare la versione che hai senza perdere i dati. Tornare a una versione più vecchia cancella i dati dell'app: ora lo Store te lo dice e ti spiega come farlo a mano.\nQuando manca la rete te lo dice a parole. Nel catalogo le icone sono più grandi.",
+      "releaseTag": "stable-pampa-store-v2.0.1",
+      "apkAsset": "pampa-store-2.0.1.apk",
+      "sizeBytes": 9529888,
+      "sha256": "cc1c2a7b4ce9aee6c0352a33efae34a09a987a59940940745d059383e0a31bbf"
     },
     "repository": {
       "repoOwner": "Casual76",
